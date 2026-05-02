@@ -1,0 +1,20 @@
+{
+  "name": "vibe-tunes",
+  "version": "1.0.0",
+  "description": "A terminal-based music player for local files with a minimal vibe.",
+  "main": "index.js",
+  "bin": {
+    "vtunes": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["music", "player", "cli", "vibe", "macos"],
+  "author": "P1Piyush",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.0.0"
+  }
+}
